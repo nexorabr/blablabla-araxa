@@ -1,0 +1,103 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Blá Blá Blá Cafeteria | Araxá</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--m:#2a170c;--a:#ffb612;--l:#d7f03c;--t:#8a4b34;--c:#fff6df;--p:#f3e3bd}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Instrument Sans',sans-serif;background:var(--c);color:var(--m);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.02;font-weight:800}
+.w{padding:0 22px;max-width:1100px;margin:0 auto}
+sec,section{display:block}
+.bar{position:sticky;top:0;z-index:5;background:var(--m);color:var(--c);display:flex;justify-content:space-between;align-items:center;padding:12px 22px;font:800 18px 'Bricolage Grotesque'}
+.bar a{color:var(--m);background:var(--a);padding:8px 16px;font:600 14px 'Instrument Sans';text-decoration:none;border-radius:4px}
+.topo{background:var(--m);color:var(--c)}
+.topo .foto img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.topo .in{padding:34px 22px 44px;max-width:1100px;margin:0 auto}
+.topo h1{font-size:clamp(46px,13vw,104px);color:var(--a)}
+.topo h1 em{font-style:normal;color:var(--l)}
+.topo p{margin:18px 0 26px;font-size:19px;max-width:30em}
+.bt{display:inline-block;background:var(--a);color:var(--m);font:600 16px 'Instrument Sans';padding:14px 22px;text-decoration:none;border-radius:4px;border:2px solid var(--m)}
+.topo .bt{border-color:var(--a)}
+.sel{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:26px;font-size:14px;color:var(--p)}
+.sel b{color:var(--l)}
+.nota{background:var(--l);padding:16px 22px;text-align:center;font:800 19px 'Bricolage Grotesque'}
+section.s{padding:64px 0}
+.s h2{font-size:clamp(34px,9vw,60px);margin-bottom:10px}
+.s .sub{margin-bottom:30px;max-width:34em}
+.vit{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.it{background:#fff;border:2px solid var(--m);min-width:0}
+.it .pic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.it .tx{padding:20px}
+.it h3{font-size:28px;margin-bottom:8px}
+.it p{margin-bottom:16px}
+.frase{background:var(--a);padding:70px 22px;text-align:center}
+.frase p{font:800 clamp(30px,8vw,64px)/1.08 'Bricolage Grotesque';max-width:16em;margin:0 auto}
+.loja{background:var(--t);color:var(--c);padding:64px 0}
+.loja h2{font-size:clamp(34px,9vw,60px);margin-bottom:14px;color:var(--l)}
+.loja .g{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:26px}
+.loja img{width:100%;aspect-ratio:4/3;object-fit:cover;border:3px solid var(--m)}
+.loja .tall img{aspect-ratio:3/4}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.gal .wide{grid-column:1/-1} .gal .wide img{aspect-ratio:16/10}
+.deps{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.dp{background:var(--m);color:var(--c);padding:26px 22px;border-left:8px solid var(--l)}
+.dp blockquote{font-size:19px;margin-bottom:14px}
+.dp figcaption{color:var(--a);font-weight:600;font-size:14px}
+.ped{background:var(--p)}
+form{background:#fff;border:2px solid var(--m);padding:22px}
+fieldset{border:0;padding:0;display:grid;gap:10px}
+legend{font:800 24px 'Bricolage Grotesque';margin-bottom:12px}
+form label{display:block;padding:12px 14px;border:2px solid var(--m);cursor:pointer}
+form label:has(input[type=checkbox]:checked){background:var(--m);color:var(--a)}
+form label:has(:focus-visible){outline:3px solid var(--t);outline-offset:2px}
+form input[type=checkbox]{margin-right:10px;accent-color:var(--a)}
+form input[type=text]{width:100%;padding:12px;border:2px solid var(--m);font:inherit;margin:8px 0 16px}
+form [data-msg]{background:var(--c);padding:14px;margin-bottom:16px;font-size:15px}
+details{border-bottom:2px solid var(--m);padding:16px 0}
+summary{font:800 20px 'Bricolage Grotesque';cursor:pointer}
+details p{margin-top:10px}
+.hor{background:var(--m);color:var(--c);padding:64px 0 120px}
+.hor h2{font-size:clamp(34px,9vw,60px);color:var(--a);margin-bottom:22px}
+.hor ul{list-style:none;padding:0;max-width:30em}
+.hor li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid #5b3a25}
+.hor .end{margin:24px 0}
+.hor .end a{color:var(--l)}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}
+@media(min-width:760px){.vit{grid-template-columns:repeat(2,minmax(0,1fr))}.loja .g{grid-template-columns:repeat(2,minmax(0,1fr))}.deps{grid-template-columns:repeat(2,minmax(0,1fr))}.topo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}.topo .foto img{aspect-ratio:auto;height:min(88vh,760px)}.fix{display:none}.gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<div class="bar"><span>Blá Blá Blá</span><a data-btn data-botao-topo target="_blank" rel="noopener" href="https://wa.me/5534960001431?text=Oi%2C%20Bl%C3%A1%20Bl%C3%A1%20Bl%C3%A1%21%20Vim%20pelo%20site.">Chamar no WhatsApp</a></div>
+<header class="topo"><div class="foto"><img src="img/topo.jpg" alt="Pão de queijo, café, bolo e croissant na mesa"></div>
+<div class="in"><h1 data-abre="0">Café, bolo e <em>pão de queijo</em></h1><p data-abre="1">Uma parada no Centro de Araxá para o cafezinho da manhã ou da tarde. Peça pelo WhatsApp e combine tudo direto com a casa.</p>
+<div data-cta-topo data-abre="2"><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5534960001431?text=Oi%2C%20Bl%C3%A1%20Bl%C3%A1%20Bl%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir pelo WhatsApp</a></div>
+<div class="sel" data-abre="3"><span><b>4,6</b> no Google</span><span>46 avaliações</span><span>Wi-fi grátis, segundo clientes</span></div></div></header>
+<div class="nota">Cafeteria na Av. Pref. Aracely de Paula, 965, Centro</div>
+<section class="s"><div class="w"><h2>O que tem na mesa</h2><p class="sub">Seis jeitos de começar. Toque em um e a mensagem já sai pronta.</p><div class="vit"><article class="it" data-entra="foto"><div class="pic"><img src="img/pao.jpg" alt="Pão de queijo" loading="lazy"></div><div class="tx"><h3>Pão de queijo</h3><p>Quentinho, para comer com o café. Uma avaliação chama de o melhor pão de queijo de Araxá.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5534960001431?text=Oi%2C%20Bl%C3%A1%20Bl%C3%A1%20Bl%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20p%C3%A3o%20de%20queijo.">Pedir pão de queijo</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café" loading="lazy"></div><div class="tx"><h3>Café</h3><p>A xícara que acompanha o pão de queijo e o bolo. Para a pausa da manhã ou da tarde.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5534960001431?text=Oi%2C%20Bl%C3%A1%20Bl%C3%A1%20Bl%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20caf%C3%A9.">Pedir café</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/capp.jpg" alt="Cappuccino" loading="lazy"></div><div class="tx"><h3>Cappuccino</h3><p>Servido em taça, com espuma por cima. Uma cliente conta que é delicioso.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5534960001431?text=Oi%2C%20Bl%C3%A1%20Bl%C3%A1%20Bl%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20cappuccino.">Pedir cappuccino</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo" loading="lazy"></div><div class="tx"><h3>Bolo</h3><p>Fatia para a hora do café. Pergunte no WhatsApp qual bolo tem hoje.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5534960001431?text=Oi%2C%20Bl%C3%A1%20Bl%C3%A1%20Bl%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20bolo.">Pedir bolo</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="Bolo de chocolate" loading="lazy"></div><div class="tx"><h3>Bolo de chocolate</h3><p>Para quem quer café, cappuccino e uma sobremesa na mesma mesa.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5534960001431?text=Oi%2C%20Bl%C3%A1%20Bl%C3%A1%20Bl%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20bolo%20de%20chocolate.">Pedir bolo de chocolate</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/croissant.jpg" alt="Croissant" loading="lazy"></div><div class="tx"><h3>Croissant</h3><p>Para o lanche rápido, no prato, junto com o café.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5534960001431?text=Oi%2C%20Bl%C3%A1%20Bl%C3%A1%20Bl%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%20croissant.">Pedir croissant</a></div></article></div></div></section>
+<section class="frase"><p data-palavras>Parou para um café e ficou pelo bolo.</p></section>
+<section class="loja"><div class="w"><h2>A casa</h2><p>Balcão de madeira com banquinhos amarelos, parede de tijolo e mesas na calçada para o café ao ar livre. Fica no Centro de Araxá, na Av. Pref. Aracely de Paula, 965.</p>
+<div class="g"><div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Blá Blá Blá Cafeteria"></div></div><div class="tall" data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Balcão com banquinhos amarelos"></div></div></div></div></section>
+<section class="s"><div class="w"><h2>Da nossa mesa para a sua</h2><div class="gal"><div class="wide"><img src="img/topo.jpg" alt="Mesa com bolo, pão de queijo, café e croissant" loading="lazy"></div><img src="img/pao.jpg" alt="Pão de queijo" loading="lazy"><img src="img/capp.jpg" alt="Cappuccino em taça" loading="lazy"><img src="img/bolo.jpg" alt="Fatia de bolo" loading="lazy"><img src="img/cafe.jpg" alt="Xícara de café" loading="lazy"></div></div></section>
+<section class="s" style="background:var(--p)"><div class="w"><h2>Quem deu 5 estrelas</h2><p class="sub">O que os clientes escreveram no Google.</p><div class="deps"><figure class="dp"><blockquote>Parabéns, lugar ótimo, café e bolo delicioso !<br>😋</blockquote><figcaption>Graziele T., no Google</figcaption></figure><figure class="dp"><blockquote>Local charmoso, excelente para um café ou matar a fome. O atendimento foi excelente. Para quem precisa dar uma parada, ainda fornece wi-fi grátis.</blockquote><figcaption>Galdino, no Google</figcaption></figure><figure class="dp"><blockquote>Tudo muito bom! Comida e bebida deliciosas.<br>O atendimento é excelente também 😍✨</blockquote><figcaption>Aléxia A., no Google</figcaption></figure><figure class="dp"><blockquote>O melhor pão de queijo de Araxá e aquele cappuccino delicioso! Excelente atendimento e um ambiente impecável.</blockquote><figcaption>Caroline B., no Google</figcaption></figure></div></div></section>
+<section class="s ped"><div class="w"><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer e envie. A casa responde com o que tem hoje e o valor.</p>
+<form data-pedido="5534960001431" data-oi="Oi, Blá Blá Blá! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="pão de queijo" checked>Pão de queijo</label><label><input type="checkbox" value="café">Café</label><label><input type="checkbox" value="cappuccino">Cappuccino</label><label><input type="checkbox" value="bolo">Bolo</label><label><input type="checkbox" value="croissant">Croissant</label></fieldset>
+<label for="det" style="border:0;padding:16px 0 0">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Blá Blá Blá! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5534960001431" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="s"><div class="w"><h2>Dúvidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido acima ou toque em qualquer item. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: a casa passa os valores do dia.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Abre de terça a domingo; segunda fica fechado. Os horários completos estão logo abaixo.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Sim: Av. Pref. Aracely de Paula, 965, Centro, Araxá. Tem mesas na calçada e, segundo um cliente, wi-fi grátis.</p></details></div></section>
+<footer class="hor"><div class="w"><h2>Horário e endereço</h2><ul><li><span>Segunda</span><span>Fechado</span></li><li><span>Terça a sexta</span><span>8h às 12h, 14h às 19h</span></li><li><span>Sábado</span><span>8h às 12h, 15h às 18h</span></li><li><span>Domingo</span><span>8h às 12h</span></li></ul>
+<p class="end">Av. Pref. Aracely de Paula, 965, Centro, Araxá - MG<br><a target="_blank" rel="noopener" href="https://maps.google.com/?cid=15714083987187126286">Ver no Google Maps</a></p>
+<a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5534960001431?text=Oi%2C%20Bl%C3%A1%20Bl%C3%A1%20Bl%C3%A1%21%20Vim%20pelo%20site.">Chamar no WhatsApp</a></div></footer>
+<a data-btn class="bt fix" id="fix" target="_blank" rel="noopener" href="https://wa.me/5534960001431?text=Oi%2C%20Bl%C3%A1%20Bl%C3%A1%20Bl%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir pelo WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
